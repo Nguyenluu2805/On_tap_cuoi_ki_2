@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NordicHome - Tinh Tế Từng Góc Nhỏ</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- 1. PALETTE MÀU BẮC ÂU --- */
+        :root {
+            --primary-green: #556B2F; /* Xanh rêu đậm */
+            --bg-cream: #FDFBF7;      /* Màu kem nền nã */
+            --text-dark: #2C2C2C;
+            --accent-wood: #8D6E63;   /* Màu gỗ */
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: var(--bg-cream);
+            color: var(--text-dark);
+        }
+
+        /* Font riêng cho tiêu đề để tạo nét sang chảnh */
+        h1, h2, h3, .navbar-brand, .stat-number {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* --- 2. CUSTOM CSS --- */
+        
+        /* Nút bấm thanh lịch */
+        .btn-nordic {
+            background-color: var(--primary-green);
+            color: white;
+            padding: 12px 35px;
+            border-radius: 0; /* Nút vuông vức tối giản */
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.85rem;
+            transition: 0.3s;
+            border: 1px solid var(--primary-green);
+        }
+        .btn-nordic:hover {
+            background-color: transparent;
+            color: var(--primary-green);
+        }
+
+        /* Ảnh Hero */
+        .hero-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 100px 0 100px 0; /* Bo góc chéo nghệ thuật */
+        }
+
+        /* Stats Section */
+        .stats-box {
+            border-right: 1px solid #E0E0E0;
+        }
+        .stats-box:last-child {
+            border-right: none;
+        }
+        .stat-number {
+            font-size: 3rem;
+            color: var(--primary-green);
+            font-style: italic; /* Chữ nghiêng nghệ thuật */
+        }
+
+        /* Navbar Link */
+        .nav-link {
+            position: relative;
+        }
+        /* Hiệu ứng gạch chân khi hover menu */
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: 5px;
+            left: 0;
+            background-color: var(--primary-green);
+            transition: width 0.3s;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-transparent py-4">
+        <div class="container">
+            <a class="navbar-brand fs-2 fw-bold" href="#">
+                Nordic<span style="color: var(--primary-green);">.</span>
+            </a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto gap-4 text-uppercase small" style="letter-spacing: 1px;">
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">Bộ Sưu Tập</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">Thiết Kế</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">Về Chúng Tôi</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                
+                <div class="col-lg-5">
+                    <p class="text-uppercase text-muted small letter-spacing-2 mb-3">— Interior Design Studio</p>
+                    
+                    <h1 class="display-3 fw-bold mb-4" style="line-height: 1.2;">
+                        Mang Thiên Nhiên <br> 
+                        <span style="color: var(--primary-green);">Vào Nhà Bạn</span>
+                    </h1>
+                    
+                    <p class="text-secondary mb-5 fs-5 fw-light">
+                        Phong cách Bắc Âu tối giản, tinh tế. Chúng tôi tạo ra không gian sống cân bằng, nơi bạn tìm thấy sự bình yên sau mỗi ngày dài.
+                    </p>
+
+                    <a href="#" class="btn btn-nordic">Xem Bộ Sưu Tập 2026</a>
+
+                    <div class="d-flex align-items-center gap-3 mt-5">
+                        <div class="rounded-circle border border-dark p-2 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <i class="fas fa-leaf text-success fs-4"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold m-0 text-uppercase small">100% Sustainable</h6>
+                            <small class="text-muted">Vật liệu thân thiện môi trường</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 offset-lg-1">
+                    <div class="position-relative">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.8NDXT52130Ts6jLOEf-o_QHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="hero-img shadow-lg" alt="Interior">
+                        
+                        <div class="position-absolute bottom-0 start-0 bg-white p-3 shadow d-none d-md-block" style="border-radius: 0 30px 0 0;">
+                            <span class="font-serif fst-italic">Since 1995</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 mt-5 border-top border-bottom border-secondary-subtle">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-4 stats-box">
+                    <div class="stat-number">500+</div>
+                    <div class="text-uppercase small letter-spacing-2 mt-2">Dự Án Hoàn Thành</div>
+                </div>
+                <div class="col-md-4 stats-box">
+                    <div class="stat-number">25</div>
+                    <div class="text-uppercase small letter-spacing-2 mt-2">Giải Thưởng Thiết Kế</div>
+                </div>
+                <div class="col-md-4 stats-box">
+                    <div class="stat-number">10</div>
+                    <div class="text-uppercase small letter-spacing-2 mt-2">Năm Kinh Nghiệm</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5 text-center">
+        <div class="container">
+            <h3 class="fw-bold mb-3">Nordic.</h3>
+            <p class="text-muted small mb-4">Ho Chi Minh City, Vietnam • hello@nordichome.vn</p>
+            <div class="d-flex justify-content-center gap-4 text-dark">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-pinterest-p"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
